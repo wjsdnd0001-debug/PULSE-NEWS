@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-19T07:51:04.536044+00:00",
+  "updated_at": "2026-12-19T14:06:41.316269+00:00",
   "articles": [
+    {
+      "type": "kr",
+      "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+] - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWDZuVHNtWVl4akRpMW9KT3pDVE9MZ0pVR3p5QzFVa1lVbjZ0QWFTT2ZUOWRWTmhRUm5PNG1Nc25IdmxDRkU4ZXV4ejg3SW9rZUF0MWN1YjR5dw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-19T12:13:15+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
     {
       "type": "kr",
       "title": "마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 - 미디어원",
@@ -129,33 +138,19 @@
       "sentiment": "중립/불명"
     },
     {
-      "type": "kr",
-      "title": "반토막 난 삼성전자 주가에 또 경고…“18만원 회복에 30년 걸릴 수도” - 데일리25",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CRzV6YVdPYWZnclg3azdLQnZHQlQ4aFJidHhNVDNFX0lYcEx0NWdfb1JZcm01VTFUMEZpUWctREY1U3dmZVQ1REtDTllneC1zR2QzVlgyOXlMdHNvaHBScWxXTDZSQll5RXl6bkZR?oc=5",
-      "source": "데일리25",
-      "published": "2026-12-18T17:11:52+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
       "type": "us",
-      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXRDQlczbnplbXQxU1A1azJGNDVCRlNMNnQ5aDJ0azBPaGFPLXBmZm9QNWEtS2ZoVU83SVlEYzk2UGVVS25hMVlySXZQUmxlV1JOUFBxODVjTkVJR3pyMHlWWVhlajliMzRrbWVMMnQxcll6dF8tWk5rbmVibkhtWkVzYnRNb0JNUWpsYnpGcTJMemRCejVpMC1iN2pJVHFrSjNxQ0V1Vm1yYjd2aFd6M25jeUYwYmM?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "2026-12-18T15:08:00+00:00",
+      "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-18T13:15:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
     {
       "type": "us",
-      "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
-      "source": "WSJ",
+      "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEVjdkR6clhiaEJMZUluX2FzN2VkRDBUcF9Xc3M3eFFfa0JfQklaOTJhaXZVMFFFcWVPaWNkREhaQjhhdFp3ampoLUJXOUkycW83V2ZQYWZxMTZmYU9YcGE1d0FrNWpWTjBLd21pZ1BIeWFaeFlBaV9EbWM0UjVNenVHWHpqU0JSbXFjNlMzOFludXB5WnQ5Nw?oc=5",
+      "source": "Yahoo Finance",
       "published": "2026-12-18T13:15:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
@@ -175,15 +170,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
       "source": "Investor's Business Daily",
       "published": "2026-12-18T13:04:00+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Micron Earnings Knock AI Trade Off Course - CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGFzRnp3YkpiUjFVenBYSm44bmVDaWlkM2ZDcHBzX1NhcVlEME9zZTVKa0FqdFpBZ2hDZDlKSWJlZ2tYZDAxWkxyVkVsQko2a2tPVmQyeEJtWDBhXzVvTHRaRG1WWTlJdFYyaGdnM1dwZXhadENuZVdvMlBnQndVRmNkUkFGMk9zTjR2RFZVUkwzWkYzVjEzZ2RCeXVvc21pUUxLMnRPOE02RVJxcm85WG1TaWdzbG5YNG4zbGtwSG9IR3htdFZRQUhlVQ?oc=5",
-      "source": "CoinCodex",
-      "published": "2026-12-18T11:52:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -284,6 +270,15 @@
     },
     {
       "type": "us",
+      "title": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZESFdjc2NMcUZVRnFuQkpjYUMzbHhqV3pERTVVR1o3R0hJR2RjbHNWY0FuSW56ZEEtQ3d2UFFQMzFIUGh0eUV6NkRqMVFtOG9DRzhsaDBQVExrd05zVGtQZElIVzY1d25UeFJGRE9HUVhZdm41cUhhX2stS0p4R09PZWNpRmw3SnVwVXJnNDIwbEd5elFBcTVVNkRKUHR5T1ZuTkZn?oc=5",
+      "source": "Coinpaper",
+      "published": "2026-12-17T15:27:53+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "us",
       "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027 - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS3hYWjlkdGx3WExOcW9DbmUybmtleC01eEFTbDRPUVkwYlJGa28yTVc1ZkpGT3k4cTRpMTZXaHlJU2VRVTNoZ2FxMFZweExPZEc4YUkxUTZiWnplcUJEVW14YXkxVWJ4bFI0OXlEX3pHUnVtb2VjMGRiWUJGOVNicEY2REhyTjJmVmw1Mi15dU1NS0dsdGgxVjRsVno2cFdtdk1Penp0Um9XWi11UFR0NEtyZFdvZzFoc1NMYmRB?oc=5",
       "source": "Nasdaq",
@@ -297,15 +292,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYThZdVhDTzdpTkZPSG9GdGhRT0x3QVBwU2JZYWVqeHQ2MmswYzdwaUxSTWh3Z2VIUDAyYXFEZnE4cXQ3bWNwZU1Sam1ROUFseUlNVENtWFBuYlVEU05Zbzd2R05GcERvcTY0WEZCSVZ1WWhvMHpabjVSWjhNdjZMTXAzdVVQRElnTDNlbUNqZDdoUXk4aWc?oc=5",
       "source": "Yahoo Finance",
       "published": "2026-12-17T10:09:12+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "Wall Street Futures Gain 1.3% as AI Spending Announcements and Micron Earnings Take Centre Stage: Dow Jones, S&P, Nasdaq - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0lWN3FtZWVOZWZkc2RpWm9SZ1Z3TUhQWnpud2dmWmVsWVRhX2RzeF9FeEVZOEdxM3lGaklnQlZsVzZMY01iUVplMTdFVXNHZkFWMTczOHNpb2Q0V3lzYzM4U2V3Sk1SWFVwRDhxc0p2X0RGdDdhNVlQTlVDQWkycg?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "2026-12-17T10:09:01+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -368,29 +354,6 @@
         {
           "name": "SK하이닉스",
           "ticker": "000660"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wLXdlSm5MT0hsWEI2RjNWUHB6R3FYWEYzbi0ydDM4NGFScjNIZmYwYlpGQzRVWmdrVHJHcnRJdFdrMkxFczJqYnE2VFNWQQ?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-17T02:56:02+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "SoftBank- and a16z-Backed Provable Launches Private Trading Platform for Tokenized US Stocks, Starting With Nvidia - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44dGk1UG1SalRZd25DMTg3RU9RcnM0YmRJY3hYZF9DZ0FlcjQyTjVHbndIRnNxWVVNMWtyVVh0S0VRcXZ2RFhDZWZKbWRWUzVnU0RWWXd6VGU1al9CMUpJOWFIc0xPRGtJZ0Q3eUZkSTd3Mm56aFE?oc=5",
-      "source": "BigGo Finance",
-      "published": "2026-12-17T01:35:00+00:00",
-      "stocks": [
-        {
-          "name": "엔비디아",
-          "ticker": "NVDA"
         }
       ],
       "sentiment": "중립/불명"
@@ -586,9 +549,9 @@
     },
     {
       "type": "us",
-      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRfVjNaYXlOcWhfUEdCTnpHdHl2RU1WUzEwVnhPSzkwdk8xcmdkNGxWNmplWF9IcHZDOW1zUFFGVDZQUEYzZk1OdFNpMEdkR2hqWk9OZDFNcXNkLVNTYU5peVBidnhEYnBvUmpuMERVZ1V1MnpnbU9WcVRGbi1BcTd0aWJ0UG5ac2o1Wk1FM1lqbVZhZDEwaU1XOWk2bGxwQ01fSk1FVmJweVNpQ2o4eDhUUnN5YWN3eGRXVA?oc=5",
-      "source": "The Motley Fool",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ1VXMl9obk1IVEpTSnozTmRrc3V4aWpXcWZiRkw3MUFhZWRRT1dSc0hiZk90a3NKbXpQenVVVjFBZ3R1Z1g3VWYzZWJYd2d5Wi1sT1RzWXBSTWViZkRnUUlWUllHaGw5NmpNVURWUkVhY1l6aTcycnJnbFhPem9kUkZzM3RxLVd5czN5YVNtd0p5RW83cng0TERtbkNsNzFlak1HWkcwRTlzSUNlRm9QeWQ3T2g1VkhCeWlicl9VZE9nQ2taYXdIY2ZLejZpWXk5eHIxUHUyaDZkWmdrU2hDdHFhOUpNZEM1UVZmell2YzVQNVc5S2c?oc=5",
+      "source": "The Globe and Mail",
       "published": "2026-11-30T08:00:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
@@ -626,15 +589,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DSzhlSjNmd3ZVUlJsanZRUlZrOHhBb1pNeDVaNWgzNUtLdWtNYThIdXdscmRJT2pTVWgyVEFvTlVFTWJ1bmVyS1JEQnQzSDdicU5WUXpTcGcxakFkdkhjMmtIcUpESWdYMV9NWmYyY1XSAXRBVV95cUxQcFFaS0FVZ0Z3cUdCSVoyemlHZDVlRURnSkpvd3hlbnlXcTl0dTMzRXZPTER0SGttUldNMkxKZG1jZjBtQkNUNGRfNXhmM1pCS2NncWtRcUNCUllfUHU1YTJtR3NXclFwVG1JV1ZCclkxVGFVRA?oc=5",
       "source": "산경투데이",
       "published": "2026-11-27T03:50:25+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "[미르의 글로벌 레이더]홍콩 웹불, 한국 주식 거래 개시…코스피·코스닥 투자 창구 확대 - 미디어펜",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96UktodVRKRHJxOXBHbHVhRkxMbUdvSEVPV1RyUkVNWGpCTzVLZElUZGJPRElWQXNZLURhRlRfMElmM0t1dk9xdDVLMGJsdlJqVWtUZtIBWEFVX3lxTFBER1k0alBSNnFQbTZtbl93QjZuWHRYVGdyNzFQNG1fYnU3Q200OWRRaXcxYWN2WEhlTkZMZmxDQzBSdDhIT0tEdUFkdlZSMkRCbXBWQzFMRjQ?oc=5",
-      "source": "미디어펜",
-      "published": "2026-11-24T08:00:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -770,6 +724,15 @@
     },
     {
       "type": "us",
+      "title": "U.S. Stocks Add to Gains Ahead of Earnings, Fed Statement - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXFITkNuNWUwVzRMV055bkVYaTZWMmpSZTFCSnN1MGh4dWZJb0wyQVI3c1c1c0EyZFZRZHlsbWRVajExeEJzc0lDQWtUY2VFRE1QRE1zM0ZJak93QllaNjlvQTZKaG81STFFelRWNnpDd204ZFRWYnB1T3ppdXFHT1JTTndZYV80R3N5SFUwdFJwTXJpRWtBanNCOWwxU0pC?oc=5",
+      "source": "WSJ",
+      "published": "2026-10-27T07:00:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "us",
       "title": "Prediction: 3 Stocks That Will Be Worth More Than Apple 5 Years From Now - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQai1ESjVQT0xzU2R3V2MyenJsNGtlbTVVZlh1S1BaNk54QVNGN0VwaWNNV0FYVFl6SFFhbjBrcGhUT2IyQ3BGM1dZRzVDTzNGWWVxYVBBaXVaNUJpMHB2SGFvcGJrazRCaVZ4V2lWX3E3V0FNbFdOYjF4cjNTUW5UbjdYN2FOX2ZyOEU0Tmkyd0N2NGtFVFNDZA?oc=5",
       "source": "The Motley Fool",
@@ -797,6 +760,15 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2RJWHBrUjVBYmNRbzdzbk81cWdUNENyUWRiQ3djbl9Cc2xaR3RfVloyVlRNQUpVYlBBQmdvNEpzT2RVUGpsdGp3TFRhbFdnQkJCMUJZODRZdjNHUTk0SmZsZ2ZuakxKZEtfNEZzSjVHazliYS1jVGNRTlRYRjVOV21CQjZMVkFZcnhXUHhkWjJuV3hhdGxn?oc=5",
       "source": "Nasdaq",
       "published": "2026-10-22T07:00:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "[마켓뷰] 코스피, 반등했지만 다시 시험대로…美 증시 동반 하락 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yaTlxQlBGMTM0b283UktQbDZhcWRKcVByM09YV2o5bXZKM25ucTM5QnZMbXZ6NEZMQWJTdXpIV0wyek9xVEtQZUc5ZE53WGNQSm5YSzZtanpxQmvSAWBBVV95cUxPeG0tTUNoZGZqWlJaZWtRQmFVNnF2dWdLcjZvVkc4R0YxMXczOXQxMzJaWEs4YUl3REFzWnRBbXp1Z0M4eWNCUjVqM3hvVmJpZmEyUXEwVnhHTV96YzMtcWc?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-10-19T07:00:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -940,6 +912,15 @@
     },
     {
       "type": "us",
+      "title": "Nasdaq notches record high close as investors focus on earnings - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV09jSm4zWHp2ODd2SmNPRHdJcUhDcjNzZ3dwYkwzZ3NSVHdyVUdUVEI0TWltb3RKQUZucVVNa2l1UzAxWmtSd0hQSWFjVXV0WVZiUjJFNGJDeEZQVlhoWDJ5WWpxLWxuc3ZVYXBLR0QxSzdZMVFjSklpUTB2Q2YwdE12VFl0bUw2RGRjZ3VoUmFlMkp4UUstYy1R?oc=5",
+      "source": "Reuters",
+      "published": "2026-10-05T07:00:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "us",
       "title": "Aave Just Turned Tokenized Apple, Nvidia and Tesla Stocks Into USDC Loan Collateral - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ3lVNXN5eTlPaU9SSGRwZ2FrcDM1bFpBZ185ZXBaaUV0dEdtUHhlU2VTaWtHcEhFT3hPUlM5QklKb2d4cDJtUVl0YkZ5eFp5aWYyUGxsWWZTUHpyU3JzUTZFNEIySHFDT1JwVWt5RDNMNTVaXzAyR0tLYWFJdkxDN0tBdER4V2ExN3RfZUNJTHpMY0Q4endJRWdFRU1SQQ?oc=5",
       "source": "Yahoo Finance",
@@ -1028,6 +1009,28 @@
     },
     {
       "type": "us",
+      "title": "Apple, Tesla, Nvidia, Medtronic, Alumis, Robinhood, Fervo, and More Stocks That Explain Today's Market -- Barrons.com - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEpYVjhuMlRUaEFBV1Qwa1JZd3JOZEI3RHc3a3N1REJyMzZBU1ZDRVdZY0NQdDhHWW1NQS1sb0c0R0wweUhQQ0ttZENpZ24xNjVCcmFoY3ZyNC05VXFaM3BxSWkxbzYtM1ViYUdKdU02U1R3QkhjeHdOQ0FsMG1acndGSGVaRHVOdmt6SFpFSnRia012RHR0WUVYREM5czhZTjFsN3VFdHNmeHhGa3c?oc=5",
+      "source": "Moomoo",
+      "published": "2026-09-01T07:00:00+00:00",
+      "stocks": [
+        {
+          "name": "엔비디아",
+          "ticker": "NVDA"
+        },
+        {
+          "name": "테슬라",
+          "ticker": "TSLA"
+        },
+        {
+          "name": "애플",
+          "ticker": "AAPL"
+        }
+      ],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "us",
       "title": "The Most Active Stocks Today Include Tesla, Nvidia, and Apple: Here's My Contrarian Take on All Three - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3FqaWZMTWxvMGtwdFlkV2xaZENBd3JvdFdCbUZLaGlmQ05nenVpb1BYY2NfeUNvWjZfSGt1RDFmNXhIbEJLSkU1YWFEWFNrOGtmUjAyUGxRamZjSXFiWVYwNkdmQnJwSXdaeUNFWHY5cGJDRldyNG83bFRkSUk2cFJGdkQ4ZUlVVXllNjIwS0t0Q0k0eXZr?oc=5",
       "source": "The Motley Fool",
@@ -1052,7 +1055,7 @@
   "top_stocks": [
     {
       "name": "삼성전자",
-      "mentions": 17
+      "mentions": 16
     },
     {
       "name": "엔비디아",
@@ -1064,11 +1067,11 @@
     },
     {
       "name": "애플",
-      "mentions": 13
+      "mentions": 14
     },
     {
       "name": "테슬라",
-      "mentions": 10
+      "mentions": 11
     },
     {
       "name": "마이크로소프트",
