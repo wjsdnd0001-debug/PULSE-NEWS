@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-20T17:17:29.218653+00:00",
+  "updated_at": "2026-12-20T21:32:56.732826+00:00",
   "articles": [
+    {
+      "type": "kr",
+      "title": "삼성전자·SK하이닉스, 올해 반도체 투자 120조원대 전망 - SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sVDFlVGF5UE5aeElUZUwyeTAwRUtnT1pTLU5abDNZZjRPb1dKamNnZDZCaDNCd25pRXRYVk04cDZvakNvdDBBcjQ4d1B3SkEzNkVr0gFYQVVfeXFMTTR3WTNOc0ZldjB4S09uenhYSnh3c3d2Zm9oelZ2RXFxb2VfRVQzX2cwLXhpdUlDWi0tbkxBR2haUTAxa3JJVDJOdlB3dkFaRjd1MmlmejJuZw?oc=5",
+      "source": "SBS Biz",
+      "published": "2026-12-20T21:16:00+00:00",
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "ticker": "005930"
+        },
+        {
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zeVkwelBRYlVVZnpwRVctamdNQ2xFZ3lqMVZjbl9uUk1UbmFSR3dxRlVwVGRfb0dYTU1Sa3hBMWJILUJZT3R6V1FTbGI5RDh4bFE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-20T21:09:00+00:00",
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sd3RwM25XU0F4Zk1LV2NYdDJPSjAxclpycFpyZXZCemlxOGFzdFVpVUxjUGg3V3hLakdrRzd5M2dKelBjQ0hTZlExOHp3ODk1cGc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-20T21:01:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "美 상원, 엔비디아 겨냥 반도체 수출통제법 만장일치 통과…삼성·SK도 '촉각' - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1COEFMa1hSMEYweHhMRTFlVk5TV0hXUktzMjFGZml6WERRSTRRY1p0b1p5dmJOdlBYaHlTR0l0TWdUc3psdlV1b25YdkZPZ2JUWlFUUDZTdVRqUkpq?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-20T20:33:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "[2026결산-①전자] 삼성·SK 반도체, 초호황…삼성·LG 가전, B2B로 돌파구 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51eWZOZWhzYkJZcjhZVkhkNnR2VWJqTVBleEEya2phSmt1cGVVSDQ1a3pFcDNldGRqZ1FpR1ZzMHB1WE13WldHNWZwSEQydTZKWDVMSkxaNk5yOU5KakxDVWpweE1pcC1nei13dVFUZjM?oc=5",
+      "source": "신아일보",
+      "published": "2026-12-20T20:00:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "us",
+      "title": "Nvidia, Tesla, Apple and Other Magnificent Seven Stocks Rally: Is the Big Tech Sell-Off Finally Over? - Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAydG9HLTNDNTZHOWtrekhnYV9aMTB4eWt6WWhYNTZuajVHekFmZWtQT0tIdW5uelRvblA4cFJzckhKSy1GdXhQcTJIajZtUWFzeFBpMmxwZ1ppYmN5T0NtaFdZN3dCaEI2aElrRHFxdnJMUDd2SEVF?oc=5",
+      "source": "Stocks Down Under",
+      "published": "2026-12-20T18:19:59+00:00",
+      "stocks": [
+        {
+          "name": "엔비디아",
+          "ticker": "NVDA"
+        },
+        {
+          "name": "테슬라",
+          "ticker": "TSLA"
+        },
+        {
+          "name": "애플",
+          "ticker": "AAPL"
+        }
+      ],
+      "sentiment": "중립/불명"
+    },
     {
       "type": "kr",
       "title": "코스피 5800선까지 반등할까…삼성전자·SK하이닉스 운명 가를 이번 주 변수 - 데일리25",
@@ -39,46 +120,28 @@
     },
     {
       "type": "kr",
+      "title": "\"본전 기다리다 기회 놓친다\"…삼성전자·SK하이닉스 고점 매수자 대응법 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWWVhUEY4NDdmYm1XNjJ0MFFHaC1LaUlBVEE5ODZMdTFUNERhVXJ6enM5RWY5aThidURCYlRmeGowUnhUcFZBZ1lIa2lnNWZDM0ZCYW9BR0txYm5EZ2ZhctIBeEFVX3lxTE1mbzlSd3RISmJJZGVack1GV19fM09NQjRsMlJJalJycGtydXB6T0RRekNReVlVb3VCbTEzZFVOY08xTjJ2Mnp4NGtTSkk2VGd6WUFhYkN0T3prU0VXakx4TlBPLWsxTHkwS0RuYVVnSU1JSTBLM3pTOA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-20T15:00:00+00:00",
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "ticker": "005930"
+        },
+        {
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
       "title": "삼성전자·SK하이닉스에 또 청신호…내년 D램 시장 사상 첫 1조달러 전망 - 데일리25",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRajFRMUR4cWFiY2tvMzd0T3BITHgtZHUwZGI5dWZjcHNOeWFkVmRacDFjc2EwNEZ5cUxCTWl1VnA5MHFXRTBnWGxydUg0bWNWVm84RzJBQU5JLVlhUGlkVjZMeFZXWHpOdW9HdmRn?oc=5",
       "source": "데일리25",
       "published": "2026-12-20T12:16:32+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        },
-        {
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "D램값 상승세 둔화···삼성전자·SK하이닉스 실적 변수는 출하량 - 뉴스웨이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LWnd6aGN2d21udmR4SGpsS1NTMnBjZ0lUYU9taEFkSXFPQkVTMWxqZy1PTVlnOElkUzJ5MFdFNEl4Z1hQa293VFpjVmdaSlA5V2VQekpqVXFqbktKOUZiMEwwbkUzM3FDUHc?oc=5",
-      "source": "뉴스웨이",
-      "published": "2026-12-20T12:01:05+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        },
-        {
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "삼성전자, 올해 D램 점유율 38% 전망…SK하이닉스 제치고 1위 - 메디컬투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zd2ZPWGxLTkNEWlVHSERneU5raDJhMUdidkpXQVg0V0VsT21mZndnUXRNWnlZTWx6ZS1md1BOWFc2Z01HS2RhRldqWVlkaURCMTh0T3lLZ1lPMVZwMGdKLU8xUGJpdWYta2lMaA?oc=5",
-      "source": "메디컬투데이",
-      "published": "2026-12-20T08:51:04+00:00",
       "stocks": [
         {
           "name": "삼성전자",
@@ -142,65 +205,20 @@
       "sentiment": "중립/불명"
     },
     {
+      "type": "us",
+      "title": "META_TITLE_QUOTE - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-20T01:11:02+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
       "type": "kr",
       "title": "삼성전자·SK하이닉스 반등만 기다렸는데…과거 폭락장서 101% 오른 업종의 공통점 - 데일리25",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QVU5qck1yYmthSzVTRktFTlBjdWQ0ZFBDMWpFRjgzQ2U3VFNNbDFvcjUtMEhFSm5rQ28xYlF6eFIyd1Q2OUVrQTZLX0tCWndSejk5cm5BRkdsTHI1V2c1SU10OGF3S3FRczM2UXBn?oc=5",
       "source": "데일리25",
       "published": "2026-12-20T00:50:00+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        },
-        {
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-19T22:07:39+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나 - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMWZDYi1kMXl5NmVjUTJISnN4NVFDSU1xV0RXUVV6WEsyRUIxdzZmTUhIQXk5OFlIZWJ0ZTRyTnhneENfTGxjQTZHUC1EMzNPbnQwc29MSTljSi15NlRfM0hyMGljMnIxUU44SmhkMzRzSWM?oc=5",
-      "source": "비즈니스포스트",
-      "published": "2026-12-19T21:00:00+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        },
-        {
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus - Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNa0JuZUh0UnUxSWRlT3VVUDZoaUxTUnZrbDJlWlJQbkwtOHBpYU9xS2lPVDV1SG1mWHFJSGVMc050Zmk3aGhoVVlQOVR2Z2RqNTJPRVZEMlZENTI1UTQ4V1BLbmlxSnctTk5qM1NYSFlBbm1ma21pNGF2SjhqTGo1MTR1UnpZTlZlbkE4cnNFN2Y2MDJlUzFUX3RMby1xMF9MaGhlWWlEQThmaFlvMm1XU3VDdTlWYldla0JXd0x3aG9BMS1Kb3dTYU5NS2tLUEgtaEdmYmE1SDN6WXhnSmZUcks1UlNBNmJ3akptSE90QzJfQUEybnZnNTk3SEtrWHJZeFRuX1hB?oc=5",
-      "source": "Stocktwits",
-      "published": "2026-12-19T20:34:14+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "나스닥 올랐는데 마이크론 6% 급락…삼성전자·SK하이닉스, 월요일 증시 긴장 - 데일리25",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Zd0JORFRacmdhcmtfM0FkX3MzeU9kQ3JVWm04Zk9mLWRxaTh6T0JYYnZNeWhSYXpJaGR6MU1qdWEzaXlOd3VPVkFiVTlla19WbWdZRDZCM2x3ZnRmVUE1MjdxM0VzaW1aWTVETzZR?oc=5",
-      "source": "데일리25",
-      "published": "2026-12-19T18:10:00+00:00",
       "stocks": [
         {
           "name": "삼성전자",
@@ -246,6 +264,15 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XUGNNbGYzM194U2dqLVZ2QlV4ZDg4emVaVnZrXy1QQmVGT09HNTRDNHVqUkJEbW9LQ2EzUF8tTUtNQkYxYVZQUzBfUV9pSFRPNWxfblIzU0lHalZzLU5pTHdxTm5mWUJfSXltNEZLa3dpQlBCVV9fT0MwbE53QQ?oc=5",
       "source": "Stocks Down Under",
       "published": "2026-12-18T20:33:56+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "us",
+      "title": "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "2026-12-18T19:50:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -314,38 +341,6 @@
     },
     {
       "type": "kr",
-      "title": "삼성전자, 글로벌 D램 1위 탈환 전망…SK하이닉스와 격차 확대 - 산경투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51blg3UHk1ZDdxeWE3dXgwcmo4ZjR3U2c4QXpWU3I1WVpmS1c3ZFdSRVB0eGZmbklQOTRURDRFWVk5SVA3RVlONzFadWhQdWVIcnhsZkhrZ3Y4N3NWT3JJRUZQT2l4ZzNWX3JFeWtWeW3SAXRBVV95cUxQLVprbWxBazRwcERteXotcWZPbEt1TzFaTUR4bWZPSHAyc1h2Y1YybXhkTWxWcE9Hblg2OEMwQkdPdk1WNEVSekVCbWFkbVVyalpnSXFPUHp6WlVRNG1xQWVpQWo1T3lPUmREakI2QWNEMUpfRg?oc=5",
-      "source": "산경투데이",
-      "published": "2026-12-18T08:20:54+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        },
-        {
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "1위 내줬던 삼성전자의 무서운 반격…1년 만에 판 뒤집는다 - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yZVlFTF83Y0lIX2txRkVkLUtPR3hyTTVrdm9oNDBvOEkxckxPMHlXZEdJd1c5dnBaLVRULXoxR3JMek5wVFk3cEVFVEhwaENxR2t1ejNuMXc5QQ?oc=5",
-      "source": "한국경제",
-      "published": "2026-12-18T06:04:12+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
       "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도 - 전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82ckRXeVdzR2xDRTIta09KMEFiS1lKV2g0ekRCZGZ3UWxicnFOZ1hLaVl6a0ItcksxTV83bGV4a0ZMWHJxaDEyWENGSTVZQQ?oc=5",
       "source": "전자신문",
@@ -364,29 +359,20 @@
     },
     {
       "type": "us",
+      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdDNC11R0JncUk2Rk1lRmZhNkd1WkRnbHJueER5aHFQcHhYZWwyeUN5VGdqTkludzJPb252V0JQdUpId0JmY1VLRXFHTlN5MHRibmZZdGFVRWwxQzA4cnlFbGJuVkIyWjVfMkhGZ05xUmJaZ1NGWFhhQkZObDcySEo1X0RvS3FpQ3lFaDZUZXl5Q3B3NkJhQTdPSElCRWJocmc?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T00:29:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "us",
       "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027 - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS3hYWjlkdGx3WExOcW9DbmUybmtleC01eEFTbDRPUVkwYlJGa28yTVc1ZkpGT3k4cTRpMTZXaHlJU2VRVTNoZ2FxMFZweExPZEc4YUkxUTZiWnplcUJEVW14YXkxVWJ4bFI0OXlEX3pHUnVtb2VjMGRiWUJGOVNicEY2REhyTjJmVmw1Mi15dU1NS0dsdGgxVjRsVno2cFdtdk1Penp0Um9XWi11UFR0NEtyZFdvZzFoc1NMYmRB?oc=5",
       "source": "Nasdaq",
       "published": "2026-12-17T10:13:00+00:00",
       "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청 - MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85b3ZKekxxVzlxX2hhSm0yZUVnclJMQWh6Y3RmVllHYTZaSzBPSUtmb3h4RjlfUlhlbWdqdXhtaS1mSVR1TWJ0ZW51YklQSnpJRXJXQ0V3aHhsc2dqSEg3TkxDNzFab1g5QXZrYXhzSFBWNXRGYUFYQdIBeEFVX3lxTE95OXp6ZmJiSTlEeW5aMW9FM293TG5YNFVtd3JDWnFaZHdaTEJfY2JOODFSZVVGcFRHWlpHMGk0dnMyUVR2QXRGbHdMa2VGQkNuY1htUi1PZUplUF9GV3NYNnlTanUxNGFWcFRQQ0tKYjlpSFIwd2dScQ?oc=5",
-      "source": "MBC 뉴스",
-      "published": "2026-12-17T07:31:39+00:00",
-      "stocks": [
-        {
-          "name": "삼성전자",
-          "ticker": "005930"
-        },
-        {
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
       "sentiment": "중립/불명"
     },
     {
@@ -431,6 +417,24 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QRVVJWFlWUE5SZkM0WmNoRDRsOEZuWjhmY2xCVmNodHI1bGVvVlBhOGpTUml3b2otT2NtMnFHRXQwUDl6M2RNMzdqYmRLVzB2VlR0cGtVaVRKdk1wSklPdUZheVM?oc=5",
       "source": "용인신문",
       "published": "2026-12-17T01:25:48+00:00",
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "ticker": "005930"
+        },
+        {
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "삼성전자·SK하이닉스 장 초반 동반 강세…美 반도체주 훈풍 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPU0JkMG90bXVmSllIT3I3TmRPRTRNbDE4clFYc1IxVWQ3cTZ6R1UzcFQ3cU11V2lGVWxweW1LcXAyQnZpVC01WkRGWS1kbEhpM3hyR1VxUTBGdGxOTUFWMHV5UVA5SUoxaGNUQzVXb3LSAXRBVV95cUxOR2lGLUQ5SkctN3NxRnpIWEMtSW41elNLbmNHN085bG02cVVYbzZsS3gwbXl6NG5RVUhKdkdlZ2dEazFfNVpWY2hpaFRZMF9USkRFaVRfSG1GOVYyUXFuOUQtOEdLY2hReTMzZjB0clJnZTFSbw?oc=5",
+      "source": "산경투데이",
+      "published": "2026-12-17T00:25:16+00:00",
       "stocks": [
         {
           "name": "삼성전자",
@@ -544,19 +548,19 @@
     },
     {
       "type": "kr",
-      "title": "국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 - 프리진경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5",
-      "source": "프리진경제",
-      "published": "2026-12-04T07:06:57+00:00",
+      "title": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓ - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-04T08:00:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
     {
       "type": "kr",
-      "title": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓ - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
-      "source": "뉴스핌",
-      "published": "2026-12-04T07:01:00+00:00",
+      "title": "국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카 - 프리진경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5",
+      "source": "프리진경제",
+      "published": "2026-12-04T07:06:57+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -575,6 +579,24 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHFYWjFiLXlNeFEya2l1S01NSUlHYXlRV1lsV3pCUUlObkp5TC1TcV8zeElrNkt4R1dockNfUXRfMTFCUkJjTU51T29OeUpWUW9WaHdLQWdHT3lXNzZyX1hDZVhNUG94dHJkbEhhaVlCSnFPZXZZdHd1aS1LMlhFV01JaHRuT25kVDFaaWVXN2FhM3QwTjVFYk1aclBETFNmeVZFTHNiN2lwdWs?oc=5",
       "source": "Nasdaq",
       "published": "2026-12-03T08:00:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "[박정식의 국내 주식시황] 美 반도체 다시 달린다…코스피·코스닥 추가 반등 기대 - 뉴스퀘스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2RWd6Q2tleUE0Q0VIYjhFeld3WEdTeXlyNXdJSEcyU09GYmhqbGR3bXMwMXpUN0h5V3pWT3ZCcmVWZENQaWQxM0k5MHBrZzZmN1l2RUV0UjlpOThqWENPYUpTM1ZnMHBBcFEyclBUTQ?oc=5",
+      "source": "뉴스퀘스트",
+      "published": "2026-12-01T08:00:00+00:00",
+      "stocks": [],
+      "sentiment": "중립/불명"
+    },
+    {
+      "type": "kr",
+      "title": "[개장시황] 美 기술주 강세에 코스피·코스닥 상승 출발 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sMk9xXy1sSWZ4dTZJWjdGMVNTcEVfb1d6NlEzNTVzdnRxeklvME1uaWtpSDlSSG8zbjFJVTM2S09ha2phbFo3Nl9mSHFRb1BpdXpqZ0tleHhJV2J5?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-01T08:00:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -634,10 +656,10 @@
     },
     {
       "type": "kr",
-      "title": "코스피 4,800선 추락…외국인 매도에 시총 4천조원 붕괴 - 산경투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2RmxCSUZUd2xQZlhCQXM3WjVCOFJ6NVRNUEEzZUNSekhvNFh6cm55djdZeGlEUDhPd3lORy04MHA1UVhDaG1UWTg5a0FMc1QwNXJSRC1iRkdqYTlEaFh0MmJWME5qeXl1dzRoWVFUVnjSAXRBVV95cUxPc2EybHB3S2wydDF3cTV6aFEyUHVYaEZCcVVMMzhBMlVpbmFVVU4yTi12XzVTZHNoMGt0Y1VrRks1MWw2ZmU2TV92YUk4WTFJZFVrTU1fNzlPWmFEN1h3S3VTSFQ2Zzdzc2hFX0xITUZzdXZyZA?oc=5",
-      "source": "산경투데이",
-      "published": "2026-11-20T08:00:00+00:00",
+      "title": "국내 증시 패닉 장세…코스닥 연중 최저치 경신, 코스피 4,600선까지 추락 - 한국NGO신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mVHdLb3hiZjllRXp2YVEyQ1ZHRXFJV2RiRUZfMzhvZVV0eTc1MndyQmxZcjF6UTRWOVcwNzIxdzRpT1VWUnpoZ1l1TG5DeXdyeV9OUXVzZ0FrWEFRZ1NMWGwxbG9ZYTY2?oc=5",
+      "source": "한국NGO신문",
+      "published": "2026-11-23T08:00:00+00:00",
       "stocks": [],
       "sentiment": "중립/불명"
     },
@@ -672,43 +694,6 @@
         {
           "name": "마이크로소프트",
           "ticker": "MSFT"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "U.S. Stocks Close Mostly Lower Ahead Of Nvidia Earnings - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOElaZHhRTExIajlzdzBQRS1PQXdNQ1gzWmpucXBjd2lOU1U5Wnl2WVpBU0NVV3VXUDQ0RUJ0Y2VFdEhiSjdvaC1aRW45VWRCM0xuOFg4NEk0d0J6SE5wTEdTQWhoTnAzcG9pZVhhTDg0bVhQZktSSC01eTdkUjBtSVk2RFNYRHNEUWc?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-11-17T08:00:00+00:00",
-      "stocks": [
-        {
-          "name": "엔비디아",
-          "ticker": "NVDA"
-        }
-      ],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "kr",
-      "title": "반도체 투매에 국내 증시 '패닉'…코스피·코스닥 동반 매도 사이드카 - 산경투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xVzlXT2ZzYTFLcG9ITE9KSDlNS0tuVXNYU2lVRjNIeUtQYmNHQ2VXcF8zS3c4N3VPTHJHV0xlczhja2lhQ3JIdmk1ME1ESzZUWUlOM3I5OUZlRU50YUJHcTBQSUtmb0RaemlfUjAzRnTSAXRBVV95cUxNQnBLY1lDdmJzMnNUQjRCWWtxRFczVzlGeEVuLWRoUFZfaW8yc0VCcXpRRy1WYnFmRWhxMWdueU0wNk5Cc210LUd5QnI4LVV1dGVfODFEd21vWG5LYkZHTEhzRlFQQ2dIc0VfS0J6RUJHaGg5eQ?oc=5",
-      "source": "산경투데이",
-      "published": "2026-11-05T08:00:00+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
-      "type": "us",
-      "title": "Meet the Only \"Magnificent Seven\" Stock That's Outperforming the S&P 500 and Nasdaq This Year (Hint: It's Not Nvidia) - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTItZnl1anVSX183RzVrcWk3YnZHVG5RaHpsd205R3FnUjd6UW82OVBsbFE5ZUJrTDUyM1BvZ1RYYmNzMjZ0OFhSV3pEd1h1NWJuUHJzU2lqc1hVMk9nY2JCTnJBQl9DU3R2dWRxbllHSGJaSlh3emJhOENsVTYyS2g4RWxTN3VtRkQtQkZ1dVRBNlhvd1p3TQ?oc=5",
-      "source": "The Motley Fool",
-      "published": "2026-11-04T08:00:00+00:00",
-      "stocks": [
-        {
-          "name": "엔비디아",
-          "ticker": "NVDA"
         }
       ],
       "sentiment": "중립/불명"
@@ -990,15 +975,6 @@
       "sentiment": "중립/불명"
     },
     {
-      "type": "kr",
-      "title": "“퇴근하고도 주식 산다”…14일부터 코스피·코스닥 밤 8시까지 거래 - 주간조선",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CV2MtOXlseGpqenVpcTBXdHBjSHpjVmhOTURqODJHTFZCZlZwMFVQSXpuTnhNejhRWDNxUDFwaG1qZUJNTzlOVlFoUnFhdmt5X0h2cEl6X1lpLWFLX2ZWSHI3R3dld2hmQ2Rn?oc=5",
-      "source": "주간조선",
-      "published": "2026-09-09T07:00:00+00:00",
-      "stocks": [],
-      "sentiment": "중립/불명"
-    },
-    {
       "type": "us",
       "title": "We Asked ChatGPT To Pick Between Tesla and Apple Stock — Here's What It Chose - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTUJlN2ZCTjdOdlVjdFN4ZEtPeDhJM3dVWmcybWEzTlM5YTRTWHNjTzUtb0d3MmQwZnFMUlJLZTFvQ2hRWlJ0RWh0S1RnT3JOQks2MEZtNmZqN0JDUXFSOTNZZmpZQjNGSzR3YVBjY1VCWjZpUk1tNHRjUXV0ODdFNDF1RzdGSnhheVpnSEV1RUVkeXc1RUtQN2ZiX2JXUQ?oc=5",
@@ -1091,23 +1067,23 @@
   "top_stocks": [
     {
       "name": "삼성전자",
-      "mentions": 20
-    },
-    {
-      "name": "SK하이닉스",
-      "mentions": 18
-    },
-    {
-      "name": "엔비디아",
-      "mentions": 15
+      "mentions": 17
     },
     {
       "name": "애플",
+      "mentions": 16
+    },
+    {
+      "name": "SK하이닉스",
       "mentions": 15
     },
     {
+      "name": "엔비디아",
+      "mentions": 14
+    },
+    {
       "name": "테슬라",
-      "mentions": 12
+      "mentions": 13
     },
     {
       "name": "마이크로소프트",
